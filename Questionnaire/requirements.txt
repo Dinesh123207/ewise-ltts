@@ -1,0 +1,1 @@
+ip install streamlit-extras streamlit-folium googlemaps streamlit-lottie

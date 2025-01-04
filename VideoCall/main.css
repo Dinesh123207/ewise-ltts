@@ -1,0 +1,128 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    /* background:#0F2027;
+    background:-webkit-linear-gradient(to right, #2C5364, #203A43, #0F2027) ;
+    background: linear-gradient(to right, #2C5364, #203A43, #0F2027); */
+}
+
+.header1{
+    /* background-color: red; */
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,0.2),rgba(0,0,0,0.75) ), url(image.png);
+    background-size: cover;
+    /* background-position: center; */
+    position: fixed;
+}
+
+.content{
+    position: absolute;
+    color: white;
+    /* font-size: 50px; */
+    width: 100%;
+    top: 20%;
+    transform: translateY(0%);
+    text-align: center;
+}
+
+.content h1{
+    font-size: 70px;
+    margin-top: 80px;
+    margin-bottom: 0;
+}
+
+.content p{
+    margin: 2px auto;
+    font-weight: 100;
+    line-height: 15px;
+}
+#join-btn{
+    position: absolute;
+    background-color: rgb(203, 201, 201);
+    top:70%;
+    left:55%;
+    margin-top:-50px;
+    margin-left:-150px;
+    font-size:18px;
+    padding:20px 40px;
+    color: black;
+    font-weight: 600;
+    border-radius: 50px;
+    border-width: 4px;
+    overflow: hidden;
+    box-shadow: 2px 5px 18px white;;
+}
+
+#video-streams{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+    height: 90vh;
+    width: 1400px;
+    margin:0 auto;
+}
+
+.video-container{
+    max-height: 100%;
+    border: 2px solid black;
+    background-color: #203A49;
+}
+
+.video-player{
+    height: 100%;
+    width: 100%;
+}
+
+button{
+    /* border:none; */
+    /* background-color: cadetblue; */
+    color:#fff;
+    padding:10px 20px;
+    font-size:16px;
+    margin:2px;
+    cursor: pointer;
+    position: absolute;
+}
+
+#leave-btn{
+    margin-left: 350px;
+    border: solid;
+    width: 180px;
+    border-color: white;
+    border-radius: 5px;
+    color: black;
+    background: linear-gradient(40deg, skyblue, pink);
+}
+#mic-btn{
+    margin-left: 550px;
+    border: solid;
+    width: 180px;
+    border-color: white;
+    border-radius: 5px;
+    color: black;
+    background: linear-gradient(40deg, skyblue, pink);
+}
+#camera-btn{
+    margin-left: 750px;
+    border: solid;
+    width: 180px;
+    border-color: white;
+    border-radius: 5px;
+    color: black;
+    background: linear-gradient(40deg, skyblue, pink);
+}
+
+#stream-controls{
+    display: none;
+    justify-content: space-between;
+    margin-top:0.5em;
+    position: absolute;
+}
+
+@media screen and (max-width:1400px){
+    #video-streams{
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        width: 95%;
+    }
+}
