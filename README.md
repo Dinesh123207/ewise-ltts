@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.svg" width="100%" alt="ewise-ltts — Project Banner" />
+</p>
+
 # ewise-ltts — Multi-Module Prototype Suite
 
 ## Detailed Summary
